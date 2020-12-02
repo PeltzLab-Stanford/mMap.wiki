@@ -1,4 +1,5 @@
-    **simplest way to install mgMap, is via PyPi:**
+**simplest way to install mgMap, is via PyPi:**
+
 
     pip install -i https://test.pypi.org/simple/ mgMap==0.0.2 --target=/path/where/to/install/ && cd mgmap
 
