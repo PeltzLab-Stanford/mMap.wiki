@@ -7,5 +7,5 @@ For input file, with *protein level residue alterations*, run the following comm
 * python3 mgmap.py -g inputfile
 
 *Expected output should contain the following files:*
-# file with proteins or gene names (depending on the input file) with mutations of interest "see here":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_functional-accessment.txt.
+# file with (i) proteins or gene names (depending on the input file) with (ii) mutations of interest, (iii) functional or regulatory regions where these mutations can be mapped, (iv) conservation of each mutated residue position "see here":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_functional-accessment.txt.
 # graph showing the number of mutations per gene/protein and conservation of each mutated positions. 
