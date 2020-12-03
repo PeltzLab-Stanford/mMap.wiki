@@ -13,19 +13,12 @@ For input file, with *protein level residue alterations*, run the following comm
 # graph showing the number of mutations per gene/protein and conservation of each mutated positions !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Mutated-Proteins-at-Conserved-Regions.png(expected output)!
 
 # files containing the output for the following analyses:
-
 bq. GO term enrichment test !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_GO-term-Enrichment.png(like)!
-
-bq. biological pathways enrichment test 
-
-bq. biological processes enrichment test 
-
+bq. biological pathways enrichment test (!https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Significantly-Altered-Biological-Pathways.png(example)!)
+bq. biological processes enrichment test !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Significantly-Altered-Biological-Process.png(example)!
 bq. significantly mutated protein functional or genome regulatory regions !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Enriched-functional-regions.png(for example: )!
-
-bq. protein network analysis
-
-bq. single cell expression data of proteins/genes with mutations !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExp.png( example here)! 
+bq. protein network analysis !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Protein_Network.png(example)! 
+bq. single cell expression data of proteins/genes with mutations !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExp.png(example here)! 
 
 # All the files (text and png) are saved in the output folder with the same name as input file.
-
 # For the better view, we also generate an elegant html page contains all the visualizations, to observe the all the analyses and develop hypothesis in a seamless way.
