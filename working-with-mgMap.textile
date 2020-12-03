@@ -19,8 +19,8 @@ For input file, with *protein level residue alterations*, run the following comm
 *biological processes enrichment* test "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_BiologicalProcess_Revigo.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Significantly-Altered-Biological-Process.png!
 *significantly mutated protein functional or genome regulatory regions* "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Enriched-functional-regions.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Enriched-functional-regions.png!
 *protein network* analysis !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Protein_Network.png!
-*single cell expression* data of proteins/genes with mutations "example ":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExpression-data.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExp.png! 
-*genes/proteins with mutations, previously known for any mouse phenotype (PubMed based literature search for gene-disease terms) "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_phenotype_accessment.txt
+*single cell expression* data of proteins/genes with mutations "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExpression-data.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExp.png! 
+*PubMed based literature search for gene-disease terms* genes/proteins with mutations, previously those known entries for mouse phenotype(s). "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_phenotype_accessment.txt
 
 * All the files (text and png) are saved in the output folder with the same name as input file.
 * For the better seamless view, we also generate an elegant html page contains all the visualizations.
