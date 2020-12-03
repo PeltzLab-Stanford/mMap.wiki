@@ -20,7 +20,7 @@ For input file, with *protein level residue alterations*, run the following comm
 5 - *significantly mutated protein functional or genome regulatory regions* "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Enriched-functional-regions.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Enriched-functional-regions.png!
 6 - *protein network* analysis !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_Protein_Network.png!
 7 - *single cell expression* data of proteins/genes with mutations "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExpression-data.txt !https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_scExp.png! 
-8 - *PubMed based literature search for gene-disease terms* genes/proteins with mutations, previously those known entries for mouse phenotype(s). "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_phenotype_accessment.txt
+8 - *PubMed based literature search for gene-disease terms* For genes/proteins with mutations, previously known entries for mouse phenotype(s). "example":https://github.com/PeltzLab-Stanford/mMap/blob/master/Example%20results/ExampleResults_phenotype_accessment.txt
 
 * All the files (text and png) are saved in the output folder with the same name as input file.
 * For the better seamless view, we also generate an elegant html page contains all the visualizations.
