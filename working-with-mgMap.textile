@@ -1,1 +1,10 @@
-The Mouse Genome Phenotype to Genotype (mgMap) was developed with a theme to unable researchers to quickly, assess the potential of alternative alleles recovered from their experiments or data analyses. 
+* Move file to the mgmap folder and run the following command for input file contains *genomics coordinates of mutations*
+
+python3 -nc <input file> 
+For input file, with protein level residue alterations, run the following command:
+
+python3 -g <input file>
+
+* Expected output should contain the following files:
+# files with proteins or gene names (depending on the input file) with mutations of interest.
+# graph showing the number of mutations per gene/protein and conservation of each mutated positions. 
