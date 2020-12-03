@@ -2,3 +2,5 @@
 
 pip install -i https://test.pypi.org/simple/ mgMap==0.0.2 --target=/path/where/to/install/ && cd mgmap
 
+**conda[TODO]**
+
