@@ -1,4 +1,4 @@
-Move file to the mgmap folder and run the following command for input file contains *genomics coordinates of mutations*
+Move input file to the mgmap folder and run the following command for input file contains *genomics coordinates of mutations*
 
 * python3 mgmap.py -nc inputfile
 
