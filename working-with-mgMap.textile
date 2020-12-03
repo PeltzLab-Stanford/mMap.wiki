@@ -1,4 +1,4 @@
-* Move file to the mgmap folder and run the following command for input file contains *genomics coordinates of mutations*
+Move file to the mgmap folder and run the following command for input file contains *genomics coordinates of mutations*
 
 * python3 mgmap.py -nc inputfile
 
@@ -6,6 +6,6 @@ For input file, with *protein level residue alterations*, run the following comm
 
 * python3 mgmap.py -g inputfile
 
-* Expected output should contain the following files:
+*Expected output should contain the following files:*
 # files with proteins or gene names (depending on the input file) with mutations of interest.
 # graph showing the number of mutations per gene/protein and conservation of each mutated positions. 
