@@ -6,5 +6,7 @@ pip install -i https://test.pypi.org/simple/ mgMap==0.0.2 --target=/path/where/t
 
 **conda**
 
+Home: https://anaconda.org/ahmed.arslan/mgmap
+
 conda install mgmap
 
